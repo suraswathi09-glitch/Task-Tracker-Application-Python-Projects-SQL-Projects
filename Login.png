@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<!-- saved from url=(0039)http://localhost/task_tracker/login.php -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login</title><link rel="stylesheet" href="./Login_files/style.css"></head><body><main class="auth card"><h1>Login</h1><form method="post"><input type="hidden" name="csrf_token" value="8ef0126f672c28f7b97613f9507fc9f216e0df0eef4ef10c86525bf7649f374b"><label>Email</label><input type="email" name="email" required=""><label>Password</label><input type="password" name="password" required=""><button>Login</button></form><p>New user? <a href="http://localhost/task_tracker/register.php">Create account</a></p></main>
+</body></html>
